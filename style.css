@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    background: white;
+    background: linear-gradient(120deg,rgb(248, 86, 86),rgb(242, 177, 55),rgb(238, 238, 64));
+}
+.container{
+    width: 450px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid gainsboro;
+}
+.container .title{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    color: transparent;
+    background-clip: text;
+}
+.container .input-field{
+    width: 100%;
+    margin: 20px 0;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 0;
+}
+.container .input-field:focus-within{
+    border: 1.5px solid blue;
+}
+.container .input-field input{
+    width: 75%;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+
+.container .input-field button{
+    width: 25%;
+    padding: 10px;
+    background: #ddd;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 550;
+    transition: all ease-in 0.3s;
+}
+
+.container .input-field button{
+    transition: all ease-in0.3s;
+}
+.container .input-field button:active{
+    background: blue;
+    color: white;
+}    
+.container .information{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.container .information .field{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    border: 1px solid silver;
+}
+.container .information .field label{
+    font-weight: 550;
+    font-size: 13px;
+}
+.container .information .field:nth-child(even){
+    background: yellowgreen;
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container .information .field:nth-child(odd){
+    background: olive;
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
